@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gabarita BNB</title>
+<meta name="claude:search" content="App de estudo em português para o concurso do Banco do Nordeste. A pessoa lê resumos, responde questões, faz provas cronometradas em um cartão-resposta digital e revisa só o que errou, com estatísticas por perfil. Visual de cartão de respostas em vinho, com bolhas preenchidas em azul. Também chamado de simulado, banco de questões ou quiz.">
+<meta name="description" content="Estudo, revisão e simulados para o concurso do Banco do Nordeste, com provas anteriores e cartão-resposta digital. Site independente.">
+<meta name="theme-color" content="#a6193c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&amp;family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="pular" href="#conteudo" data-acao="pular">Ir para o conteúdo</a>
+
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="marca" href="#inicio" aria-label="Gabarita BNB, início">
+      <svg viewBox="0 0 46 16" aria-hidden="true"><circle cx="8" cy="8" r="6"/><circle cx="23" cy="8" r="6" class="cheia"/><circle cx="38" cy="8" r="6"/></svg>
+      <span>Gabarita BNB</span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#estudar">Estudar</a>
+      <a href="#revisar">Revisar <span class="contador" data-contador hidden></span></a>
+      <a href="#prova">Prova</a>
+      <a href="#antigas">Provas anteriores</a>
+      <a href="#pesquisar">Pesquisar</a>
+    </nav>
+    <a class="conta" href="#perfil" data-conta hidden></a>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+  <noscript><p class="vazio">Este site precisa de JavaScript para funcionar. Ative-o nas configurações do navegador.</p></noscript>
+</main>
+
+<footer class="rodape">
+  <p>Site de estudo independente, sem vínculo com o Banco do Nordeste, a FGV, a Cesgranrio ou o Cebraspe. <a href="#sobre">De onde vêm as questões</a></p>
+</footer>
+
+<nav class="abas" aria-label="Atalhos">
+  <a href="#inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20h-5.5v-5h-5v5H4z"/></svg>Início</a>
+  <a href="#estudar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500zM12 6.500V19"/></svg>Estudar</a>
+  <a href="#revisar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.200-5.100M5 4v4h4"/></svg>Revisar<span class="contador" data-contador hidden></span></a>
+  <a href="#prova"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16H6z"/><circle cx="9.500" cy="9" r="1.200"/><circle cx="9.500" cy="15" r="1.200"/><path d="M12.500 9H16M12.500 15H16"/></svg>Prova</a>
+  <a href="#perfil"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.500" r="3.500"/><path d="M5 20c.8-4 3.500-6 7-6s6.200 2 7 6"/></svg>Perfil</a>
+</nav>
+
+<dialog class="painel" id="painel" aria-labelledby="painel-titulo"></dialog>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<script src="js/core.js"></script>
+<script src="js/store.js"></script>
+<script src="js/dados/concurso.js"></script>
+<script src="js/dados/provas.js"></script>
+<script src="js/dados/teoria.js"></script>
+<script src="js/dados/questoes.js"></script>
+<script src="js/nuvem.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
